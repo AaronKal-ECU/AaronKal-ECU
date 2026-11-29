@@ -1,7 +1,7 @@
 ## [ME](https://www.linkedin.com/in/aaronkal)
 software engineer graduate completing postgrad in AI in 2027. current automation intern for Eloize.co
 
-# FOUNDER OF [KALTEC](kaltec.au)
+# FOUNDER OF [KALTEC](https://kaltec.au)
 building an engineering fabrication company, 100% open-sourced and self-funded, offering specialised solutions for real Australians.
 
 
