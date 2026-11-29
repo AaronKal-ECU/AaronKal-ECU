@@ -1,9 +1,10 @@
-## ME
+## [ME](kaltec.au)
 software engineer graduate completing postgrad in AI in 2027. current automation intern for Eloize.co
 
 # FOUNDER OF [KALTEC](kaltec.au)
 building an engineering fabrication company, 100% open-sourced and self-funded, offering specialised solutions for real Australians.
-# kaltec.au
+
+
 
 <!--
 **AaronKal-ECU/AaronKal-ECU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
